@@ -1,0 +1,1287 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "GAMEPLAY: It's overtime, sudden death. What is your mindset?",
+      "options": [
+        {
+          "text": "All in! I bridge spam everything to overwhelm them.",
+          "traits": { "aggression": 9, "risk_taking": 9, "patience": 2, "discipline": 2 }
+        },
+        {
+          "text": "Defend perfectly and spell cycle. Don't risk it.",
+          "traits": { "patience": 9, "discipline": 8, "risk_taking": 2, "intelligence": 7 }
+        },
+        {
+          "text": "Try a tricky, unexpected play to catch them off guard.",
+          "traits": { "intelligence": 8, "independence": 7, "risk_taking": 6, "aggression": 5 }
+        },
+        {
+          "text": "I panic a little, honestly.",
+          "traits": { "emotional_stability": 3, "discipline": 3, "aggression": 4, "patience": 4 }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "PERSONALITY: You are working on a team project. What is your role?",
+      "options": [
+        {
+          "text": "The Leader: I assign tasks and keep the vision.",
+          "traits": { "leadership": 9, "social_energy": 7, "independence": 6, "aggression": 6 }
+        },
+        {
+          "text": "The Specialist: I do my one part perfectly in peace.",
+          "traits": { "independence": 9, "social_energy": 3, "discipline": 8, "loyalty": 6 }
+        },
+        {
+          "text": "The Glue: I keep everyone happy and resolve fights.",
+          "traits": { "social_energy": 9, "loyalty": 9, "emotional_stability": 8, "aggression": 2 }
+        },
+        {
+          "text": "The Wildcard: I improvise and help where needed.",
+          "traits": { "risk_taking": 7, "patience": 4, "independence": 5, "discipline": 4 }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "GAMEPLAY: Your opponent BMs (Bad Manners) you after taking a tower.",
+      "options": [
+        {
+          "text": "I get angry and emote spam back immediately.",
+          "traits": { "emotional_stability": 2, "aggression": 8, "discipline": 2, "social_energy": 7 }
+        },
+        {
+          "text": "I ignore it. I play better when I'm focused.",
+          "traits": { "emotional_stability": 9, "discipline": 9, "intelligence": 7, "patience": 8 }
+        },
+        {
+          "text": "I laugh. It's just a game!",
+          "traits": { "emotional_stability": 8, "social_energy": 8, "aggression": 3, "patience": 6 }
+        },
+        {
+          "text": "I get demotivated and play worse.",
+          "traits": { "emotional_stability": 3, "risk_taking": 2, "leadership": 2, "discipline": 3 }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "PERSONALITY: A friend cancels plans on you last minute.",
+      "options": [
+        {
+          "text": "I call them out. That's disrespectful.",
+          "traits": { "aggression": 7, "loyalty": 6, "patience": 3, "emotional_stability": 5 }
+        },
+        {
+          "text": "No worries! I'll enjoy my alone time.",
+          "traits": { "independence": 9, "emotional_stability": 8, "social_energy": 3, "patience": 8 }
+        },
+        {
+          "text": "I immediately text other friends to hang out.",
+          "traits": { "social_energy": 10, "independence": 2, "risk_taking": 6, "aggression": 4 }
+        },
+        {
+          "text": "I feel hurt but say nothing.",
+          "traits": { "emotional_stability": 4, "aggression": 2, "loyalty": 8, "leadership": 2 }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "GAMEPLAY: Which archetype appeals to you most?",
+      "options": [
+        {
+          "text": "Beatdown (Golem/Giant) - Build a massive unstoppable push.",
+          "traits": { "patience": 9, "leadership": 7, "discipline": 7, "risk_taking": 3 }
+        },
+        {
+          "text": "Cycle/Bait (Hog/Log Bait) - Fast, annoying, outplay them.",
+          "traits": { "intelligence": 9, "aggression": 6, "discipline": 8, "risk_taking": 5 }
+        },
+        {
+          "text": "Bridge Spam (E-Barbs/Bandit) - Punish mistakes instantly.",
+          "traits": { "aggression": 9, "patience": 2, "risk_taking": 9, "intelligence": 4 }
+        },
+        {
+          "text": "Siege (X-Bow/Mortar) - Control the game from my side.",
+          "traits": { "independence": 9, "intelligence": 8, "social_energy": 2, "loyalty": 5 }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "PERSONALITY: How do you handle rules?",
+      "options": [
+        {
+          "text": "Rules are there for a reason. I follow them.",
+          "traits": { "discipline": 10, "loyalty": 9, "risk_taking": 2, "aggression": 3 }
+        },
+        {
+          "text": "I follow them if they make sense, otherwise I ignore them.",
+          "traits": { "independence": 8, "intelligence": 7, "leadership": 6, "discipline": 5 }
+        },
+        {
+          "text": "Rules are meant to be broken!",
+          "traits": { "risk_taking": 10, "discipline": 1, "aggression": 7, "independence": 7 }
+        },
+        {
+          "text": "I prefer to make my own rules.",
+          "traits": { "leadership": 9, "independence": 9, "intelligence": 6, "loyalty": 4 }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "GAMEPLAY: You are in a 2v2 match and your teammate leaves.",
+      "options": [
+        {
+          "text": "I fight to the bitter end. Never give up.",
+          "traits": { "loyalty": 10, "discipline": 9, "aggression": 6, "emotional_stability": 7 }
+        },
+        {
+          "text": "I just leave too. Waste of time.",
+          "traits": { "patience": 2, "loyalty": 2, "discipline": 3, "independence": 6 }
+        },
+        {
+          "text": "I try to troll the opponents for fun.",
+          "traits": { "social_energy": 7, "discipline": 2, "risk_taking": 8, "emotional_stability": 6 }
+        },
+        {
+          "text": "I spam 'Good Game' and wait for it to end.",
+          "traits": { "patience": 4, "leadership": 2, "aggression": 2, "risk_taking": 2 }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "PERSONALITY: What is your biggest flaw?",
+      "options": [
+        {
+          "text": "I'm too stubborn.",
+          "traits": { "aggression": 6, "patience": 4, "discipline": 6, "emotional_stability": 5 }
+        },
+        {
+          "text": "I overthink everything.",
+          "traits": { "intelligence": 8, "risk_taking": 2, "action": 2, "emotional_stability": 4 }
+        },
+        {
+          "text": "I'm too impulsive.",
+          "traits": { "risk_taking": 9, "discipline": 2, "patience": 2, "aggression": 7 }
+        },
+        {
+          "text": "I'm too dependent on others.",
+          "traits": { "independence": 2, "loyalty": 8, "social_energy": 8, "leadership": 2 }
+        }
+      ]
+    }
+  ]
+,
+  "cards": [
+    {
+      "id": "knight",
+      "name": "Knight",
+      "rarity": "Common",
+      "image":"/image/knight.png",
+      "role": "Tank",
+      "description": "You're the Knight - reliable, protective, and emotionally grounded. You're the steady rock that everyone can depend on. Predictable in the best way, you bring stability and loyalty to every relationship.",
+      "traits": {
+        "aggression": 4,
+        "patience": 8,
+        "intelligence": 6,
+        "emotional_stability": 9,
+        "leadership": 6,
+        "loyalty": 10,
+        "risk_taking": 3,
+        "independence": 6,
+        "social_energy": 5,
+        "discipline": 9
+      },
+      "strengths": ["Reliable", "Protective", "Emotionally grounded"],
+      "flaws": ["Predictable", "Low excitement"],
+      "relationship_style": "Steady, loyal, and protective partner."
+    },
+    {
+      "id": "archers",
+      "name": "Archers",
+      "rarity": "Common",
+      "image": "/image/archers.png",
+      "role": "Ranged Support",
+      "description": "You're the Archers - balanced, adaptable, and supportive. You know how to work from behind the scenes, providing crucial support while staying flexible. You value harmony but sometimes need reassurance.",
+      "traits": {
+        "aggression": 5,
+        "patience": 7,
+        "intelligence": 7,
+        "emotional_stability": 6,
+        "leadership": 4,
+        "loyalty": 7,
+        "risk_taking": 4,
+        "independence": 6,
+        "social_energy": 6,
+        "discipline": 8
+      },
+      "strengths": ["Balanced", "Adaptable"],
+      "flaws": ["Fragile", "Conflict-averse"],
+      "relationship_style": "Supportive but needs reassurance."
+    },
+    {
+      "id": "skeletons",
+      "name": "Skeletons",
+      "rarity": "Common",
+      "image": "/image/skeletons.png",
+      "role": "Distraction",
+      "description": "You're the Skeletons - playful, adaptable, and full of energy! Life's a party and you bring the fun wherever you go. You're spontaneous and entertaining, though not always the most reliable for long-term commitments.",
+      "traits": {
+        "aggression": 3,
+        "patience": 5,
+        "intelligence": 4,
+        "emotional_stability": 3,
+        "leadership": 1,
+        "loyalty": 6,
+        "risk_taking": 7,
+        "independence": 2,
+        "social_energy": 9,
+        "discipline": 2
+      },
+      "strengths": ["Playful", "Adaptable"],
+      "flaws": ["Unreliable"],
+      "relationship_style": "Fun but not dependable long-term."
+    },
+    {
+      "id": "goblins",
+      "name": "Goblins",
+      "rarity": "Common",
+      "image": "/image/goblins.png",
+      "role": "Fast DPS",
+      "description": "You're the Goblins - energetic, quick-thinking, and always on the move! You thrive on excitement and spontaneity. You're the friend who makes life an adventure, though your consistency can be... variable.",
+      "traits": {
+        "aggression": 6,
+        "patience": 3,
+        "intelligence": 5,
+        "emotional_stability": 4,
+        "leadership": 3,
+        "loyalty": 5,
+        "risk_taking": 8,
+        "independence": 6,
+        "social_energy": 8,
+        "discipline": 3
+      },
+      "strengths": ["Energetic", "Quick-thinking"],
+      "flaws": ["Greedy", "Inconsistent"],
+      "relationship_style": "Exciting but unreliable."
+    },
+    {
+      "id": "minions",
+      "name": "Minions",
+      "rarity": "Common",
+      "image": "/image/minions.png",
+      "role": "Flying DPS",
+      "description": "You're the Minions - supportive, loyal, and always there when needed. You work best as part of a team and thrive when you have clear direction. You're dependable but sometimes need guidance to truly shine.",
+      "traits": {
+        "aggression": 6,
+        "patience": 5,
+        "intelligence": 4,
+        "emotional_stability": 5,
+        "leadership": 2,
+        "loyalty": 7,
+        "risk_taking": 6,
+        "independence": 3,
+        "social_energy": 6,
+        "discipline": 5
+      },
+      "strengths": ["Supportive", "Loyal"],
+      "flaws": ["Dependent"],
+      "relationship_style": "Needs guidance and reassurance."
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "rarity": "Rare",
+      "image": "/image/giant.png",
+      "role": "Tank",
+      "description": "You're the Giant - calm, protective, and incredibly patient. You're the gentle giant who provides unwavering support and protection. You have quiet strength and unshakeable dependability.",
+      "traits": {
+        "aggression": 6,
+        "patience": 9,
+        "intelligence": 4,
+        "emotional_stability": 8,
+        "leadership": 7,
+        "loyalty": 9,
+        "risk_taking": 3,
+        "independence": 4,
+        "social_energy": 5,
+        "discipline": 8
+      },
+      "strengths": ["Calm", "Protective"],
+      "flaws": ["Emotionally quiet"],
+      "relationship_style": "Quiet strength and dependability."
+    },
+    {
+      "id": "hog_rider",
+      "name": "Hog Rider",
+      "rarity": "Rare",
+      "image": "/image/hog_rider.png",
+      "role": "Win Condition",
+      "description": "You're the Hog Rider - charismatic, fearless, and unstoppable! You charge into life with confidence and enthusiasm. You're thrilling to be around but your impulsiveness can sometimes lead to chaos.",
+      "traits": {
+        "aggression": 9,
+        "patience": 2,
+        "intelligence": 5,
+        "emotional_stability": 4,
+        "leadership": 7,
+        "loyalty": 6,
+        "risk_taking": 10,
+        "independence": 9,
+        "social_energy": 10,
+        "discipline": 3
+      },
+      "strengths": ["Charismatic", "Fearless"],
+      "flaws": ["Impulsive", "Commitment issues"],
+      "relationship_style": "Thrilling but emotionally unstable."
+    },
+    {
+      "id": "skeleton_army",
+      "name": "Skeleton Army",
+      "rarity": "Epic",
+      "image": "/image/skeleton_army.png",
+      "role": "Swarm",
+      "description": "You're the Skeleton Army - you believe there is strength in numbers. You hate being alone and thrive in social settings where you can overwhelm problems with the help of your friends. You can be a bit fragile individually, but together you are terrifying.",
+      "traits": {
+        "aggression": 7,
+        "patience": 2,
+        "intelligence": 3,
+        "emotional_stability": 4,
+        "leadership": 2,
+        "loyalty": 10,
+        "risk_taking": 8,
+        "independence": 1,
+        "social_energy": 10,
+        "discipline": 4
+      },
+      "strengths": ["Collaborative", "Overwhelming"],
+      "flaws": ["Dependent", "Fragile alone"],
+      "relationship_style": "Clingy but incredibly supportive group-think."
+    },
+    {
+      "id": "barbarians",
+      "name": "Barbarians",
+      "rarity": "Common",
+      "image": "/image/barbarians.png",
+      "role": "Swarm Fighter",
+      "description": "You're the Barbarians - tough, simple, and loyal brothers in arms. You don't overthink things; when you see a problem, you surround it and smash it. You value camaraderie and brute strength over complex strategies.",
+      "traits": {
+        "aggression": 7,
+        "patience": 4,
+        "intelligence": 3,
+        "emotional_stability": 6,
+        "leadership": 4,
+        "loyalty": 9,
+        "risk_taking": 6,
+        "independence": 4,
+        "social_energy": 8,
+        "discipline": 5
+      },
+      "strengths": ["Solid", "Team-oriented"],
+      "flaws": ["Simple-minded", "Stubborn"],
+      "relationship_style": "Loyal, protective, but not very deep."
+    },
+    {
+      "id": "mega_knight",
+      "name": "Mega Knight",
+      "rarity": "Legendary",
+      "image": "/image/mega_knight.png",
+      "role": "Tank",
+      "description": "You're the Mega Knight - you love making a grand entrance! You are dramatic, heavy-hitting, and impossible to ignore. You solve problems by crushing them with style. You might be a bit of a show-off, but you definitely get results.",
+      "traits": {
+        "aggression": 8,
+        "patience": 3,
+        "intelligence": 4,
+        "emotional_stability": 6,
+        "leadership": 8,
+        "loyalty": 7,
+        "risk_taking": 9,
+        "independence": 7,
+        "social_energy": 9,
+        "discipline": 4
+      },
+      "strengths": ["Charismatic", "Impactful"],
+      "flaws": ["Attention-seeking", "Heavy-handed"],
+      "relationship_style": "Dramatic and sweeping gestures of affection."
+    },
+    {
+      "id": "baby_dragon",
+      "name": "Baby Dragon",
+      "rarity": "Epic",
+      "image": "/image/baby_dragon.png",
+      "role": "Splash Tank",
+      "description": "You're the Baby Dragon - cute, playful, but surprisingly tough. You go with the flow and handle messy situations with a splash of positivity. You are balanced and reliable, fitting in with almost any crowd.",
+      "traits": {
+        "aggression": 5,
+        "patience": 6,
+        "intelligence": 5,
+        "emotional_stability": 7,
+        "leadership": 4,
+        "loyalty": 8,
+        "risk_taking": 5,
+        "independence": 6,
+        "social_energy": 7,
+        "discipline": 6
+      },
+      "strengths": ["Adaptable", "Cheerful"],
+      "flaws": ["Lacks focus", "Easily distracted"],
+      "relationship_style": "Easy-going and playful partner."
+    },
+    {
+      "id": "inferno_dragon",
+      "name": "Inferno Dragon",
+      "rarity": "Legendary",
+      "image": "/image/inferno_dragon.png",
+      "role": "Tank Killer",
+      "description": "You're the Inferno Dragon - intense and focused. You might take a while to warm up, but once you lock onto a goal (or a person), your intensity melts through any barrier. You are terrifyingly dedicated.",
+      "traits": {
+        "aggression": 4,
+        "patience": 8,
+        "intelligence": 7,
+        "emotional_stability": 5,
+        "leadership": 3,
+        "loyalty": 9,
+        "risk_taking": 3,
+        "independence": 7,
+        "social_energy": 3,
+        "discipline": 9
+      },
+      "strengths": ["Focused", "Persistent"],
+      "flaws": ["Tunnel vision", "Intense"],
+      "relationship_style": "Slow burn that becomes an intense obsession."
+    },
+    {
+      "id": "electro_dragon",
+      "name": "Electro Dragon",
+      "rarity": "Epic",
+      "image": "/image/electro_dragon.png",
+      "role": "Disruptor",
+      "description": "You're the Electro Dragon - shocking and disruptive. You have a way of stopping people in their tracks and forcing them to reset their plans. You can be a bit chaotic, bouncing from one thing to another.",
+      "traits": {
+        "aggression": 6,
+        "patience": 4,
+        "intelligence": 6,
+        "emotional_stability": 4,
+        "leadership": 3,
+        "loyalty": 6,
+        "risk_taking": 6,
+        "independence": 6,
+        "social_energy": 5,
+        "discipline": 3
+      },
+      "strengths": ["Disruptive", "Impactful"],
+      "flaws": ["Chaotic", "Unfocused"],
+      "relationship_style": "Electric connection but prone to stalling."
+    },
+    {
+      "id": "skeleton_dragons",
+      "name": "Skeleton Dragons",
+      "rarity": "Common",
+      "image": "/image/skeleton_dragons.png",
+      "role": "Splash Support",
+      "description": "You're the Skeleton Dragons - frail but annoying! You love to bicker and gossip. You are inseparable from your best friend, and together you create a lot of chaos, even if you can't take much heat yourself.",
+      "traits": {
+        "aggression": 6,
+        "patience": 3,
+        "intelligence": 4,
+        "emotional_stability": 3,
+        "leadership": 2,
+        "loyalty": 8,
+        "risk_taking": 7,
+        "independence": 2,
+        "social_energy": 8,
+        "discipline": 3
+      },
+      "strengths": ["Social", "Pesky"],
+      "flaws": ["Fragile", "Codependent"],
+      "relationship_style": "Needs a partner to function properly."
+    },
+    {
+      "id": "goblin_giant",
+      "name": "Goblin Giant",
+      "rarity": "Epic",
+      "image": "/image/goblin_giant.png",
+      "role": "Tank",
+      "description": "You're the Goblin Giant - a gentle giant with a heavy burden. You carry others on your back (literally) and protect them while marching forward. You are surprisingly deceptively fast when you have a goal.",
+      "traits": {
+        "aggression": 6,
+        "patience": 7,
+        "intelligence": 5,
+        "emotional_stability": 8,
+        "leadership": 6,
+        "loyalty": 9,
+        "risk_taking": 5,
+        "independence": 5,
+        "social_energy": 6,
+        "discipline": 7
+      },
+      "strengths": ["Protective", "Purposeful"],
+      "flaws": ["Carries too much baggage"],
+      "relationship_style": "The supportive protector who does the heavy lifting."
+    },
+    {
+      "id": "dart_goblin",
+      "name": "Dart Goblin",
+      "rarity": "Rare",
+      "image": "/image/dart_goblin.png",
+      "role": "Sniper",
+      "description": "You're the Dart Goblin - hyperactive and distant. You like to stay on the sidelines and take shots from afar, chewing gum and moving fast. You hate being pinned down or trapped in emotional conversations.",
+      "traits": {
+        "aggression": 7,
+        "patience": 2,
+        "intelligence": 6,
+        "emotional_stability": 5,
+        "leadership": 2,
+        "loyalty": 4,
+        "risk_taking": 8,
+        "independence": 9,
+        "social_energy": 7,
+        "discipline": 3
+      },
+      "strengths": ["Fast", "Independent"],
+      "flaws": ["Annoying", "Non-committal"],
+      "relationship_style": "Fun and fast-paced, but emotionally distant."
+    },
+    {
+      "id": "skeleton_king",
+      "name": "Skeleton King",
+      "rarity": "Champion",
+      "image": "/image/skeleton_king.png",
+      "role": "Tank",
+      "description": "You're the Skeleton King - the menacing leader of the underworld. You collect the souls of those around you to fuel your power. You are commanding, intimidating, and thrive when there is chaos nearby.",
+      "traits": {
+        "aggression": 6,
+        "patience": 6,
+        "intelligence": 7,
+        "emotional_stability": 7,
+        "leadership": 10,
+        "loyalty": 5,
+        "risk_taking": 5,
+        "independence": 8,
+        "social_energy": 4,
+        "discipline": 8
+      },
+      "strengths": ["Commanding", "Resilient"],
+      "flaws": ["Intimidating", "Using others"],
+      "relationship_style": "Dominant and demands total loyalty."
+    },
+    {
+      "id": "little_prince",
+      "name": "Little Prince",
+      "rarity": "Champion",
+      "image": "/image/little_prince.png",
+      "role": "Ranged Support",
+      "description": "You're the Little Prince - spoil, bratty, but powerful. You rely on others (like your Guardian) to save you when things get tough. You have a huge ego and expect the world to revolve around you.",
+      "traits": {
+        "aggression": 4,
+        "patience": 1,
+        "intelligence": 6,
+        "emotional_stability": 2,
+        "leadership": 5,
+        "loyalty": 3,
+        "risk_taking": 9,
+        "independence": 1,
+        "social_energy": 8,
+        "discipline": 1
+      },
+      "strengths": ["Ambitious", "Confident"],
+      "flaws": ["Entitled", "Dependent"],
+      "relationship_style": "High maintenance and demands protection."
+    },
+    {
+      "id": "dark_prince",
+      "name": "Dark Prince",
+      "rarity": "Epic",
+      "image": "/image/dark_prince.png",
+      "role": "Splash Charger",
+      "description": "You're the Dark Prince - guarded and mysterious. You keep a shield up to protect your emotions, but once that shield is broken, you are surprisingly vulnerable. You charge into conflict but keep your true self hidden.",
+      "traits": {
+        "aggression": 8,
+        "patience": 4,
+        "intelligence": 6,
+        "emotional_stability": 5,
+        "leadership": 5,
+        "loyalty": 7,
+        "risk_taking": 8,
+        "independence": 7,
+        "social_energy": 4,
+        "discipline": 6
+      },
+      "strengths": ["Resilient", "Brave"],
+      "flaws": ["Guarded", "Cynical"],
+      "relationship_style": "Hard to get close to, but protects those he loves."
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "rarity": "Epic",
+      "image": "/image/prince.png",
+      "role": "Single Target Charger",
+      "description": "You're the Prince - noble, direct, and driven. When you see what you want, you charge straight for it with zero hesitation. You can be a bit narrow-minded, often getting distracted by the first thing in your path.",
+      "traits": {
+        "aggression": 9,
+        "patience": 3,
+        "intelligence": 4,
+        "emotional_stability": 6,
+        "leadership": 7,
+        "loyalty": 8,
+        "risk_taking": 9,
+        "independence": 6,
+        "social_energy": 6,
+        "discipline": 5
+      },
+      "strengths": ["Decisive", "Strong"],
+      "flaws": ["Tunnel vision", "Impulsive"],
+      "relationship_style": "Direct pursuit and chivalrous romance."
+    },
+    {
+      "id": "bandit",
+      "name": "Bandit",
+      "rarity": "Legendary",
+      "image": "/image/bandit.png",
+      "role": "Assassin",
+      "description": "You're the Bandit - stealthy, elusive, and independent. You dash through problems invincible and untouchable. You steal hearts and resources, but you're hard to pin down for a commitment.",
+      "traits": {
+        "aggression": 8,
+        "patience": 4,
+        "intelligence": 8,
+        "emotional_stability": 6,
+        "leadership": 3,
+        "loyalty": 4,
+        "risk_taking": 10,
+        "independence": 10,
+        "social_energy": 5,
+        "discipline": 5
+      },
+      "strengths": ["Clever", "Independent"],
+      "flaws": ["Elusive", "Untrustworthy"],
+      "relationship_style": "Hard to catch, loves the chase."
+    },
+    {
+      "id": "mighty_miner",
+      "name": "Mighty Miner",
+      "rarity": "Champion",
+      "image": "/image/mighty_miner.png",
+      "role": "Tank Killer",
+      "description": "You're the Mighty Miner - strategic and adaptable. You prefer to dig deep and solve problems from a different angle. If things get tough, you switch lanes and approach from a new perspective.",
+      "traits": {
+        "aggression": 5,
+        "patience": 7,
+        "intelligence": 8,
+        "emotional_stability": 8,
+        "leadership": 6,
+        "loyalty": 7,
+        "risk_taking": 6,
+        "independence": 8,
+        "social_energy": 5,
+        "discipline": 8
+      },
+      "strengths": ["Strategic", "Flexible"],
+      "flaws": ["Avoidant", "Complex"],
+      "relationship_style": "Thoughtful but prone to changing his mind."
+    },
+    {
+      "id": "goblin_machine",
+      "name": "Goblin Machine",
+      "rarity": "Epic",
+      "image": "/image/goblin_machine.png",
+      "role": "Siege",
+      "description": "You're the Goblin Machine - a weird mix of genius and craziness. You are mechanical, precise, but powered by chaotic energy. People often don't understand how you work, but they respect the output.",
+      "traits": {
+        "aggression": 6,
+        "patience": 5,
+        "intelligence": 9,
+        "emotional_stability": 4,
+        "leadership": 2,
+        "loyalty": 5,
+        "risk_taking": 7,
+        "independence": 6,
+        "social_energy": 3,
+        "discipline": 7
+      },
+      "strengths": ["Innovative", "Unique"],
+      "flaws": ["Awkward", "Volatile"],
+      "relationship_style": "Intellectual connection, socially awkward."
+    },
+    {
+      "id": "hunter",
+      "name": "Hunter",
+      "rarity": "Epic",
+      "image": "/image/hunter.png",
+      "role": "Defense",
+      "description": "You're the Hunter - grumpy and protective of your personal space. You deal massive damage up close but are useless from afar. You keep your circle small and tight.",
+      "traits": {
+        "aggression": 7,
+        "patience": 6,
+        "intelligence": 5,
+        "emotional_stability": 5,
+        "leadership": 3,
+        "loyalty": 8,
+        "risk_taking": 4,
+        "independence": 8,
+        "social_energy": 2,
+        "discipline": 7
+      },
+      "strengths": ["Protective", "Honest"],
+      "flaws": ["Anti-social", "Brusque"],
+      "relationship_style": "Rough exterior, soft heart for those close to him."
+    },
+    {
+      "id": "bomber",
+      "name": "Bomber",
+      "rarity": "Common",
+      "image": "/image/bomber.png",
+      "role": "Splash Support",
+      "description": "You're the Bomber - small but explosive! You have a short fuse and deal with problems by blowing them up. You are simple, direct, and slightly dangerous to be around.",
+      "traits": {
+        "aggression": 7,
+        "patience": 3,
+        "intelligence": 4,
+        "emotional_stability": 3,
+        "leadership": 2,
+        "loyalty": 6,
+        "risk_taking": 8,
+        "independence": 5,
+        "social_energy": 6,
+        "discipline": 4
+      },
+      "strengths": ["Impactful", "Energetic"],
+      "flaws": ["Volatile", "Short-tempered"],
+      "relationship_style": "Intense and prone to arguments."
+    },
+    {
+      "id": "goblin_cage",
+      "name": "Goblin Cage",
+      "rarity": "Rare",
+      "image": "/image/goblin_cage.png",
+      "role": "Building/Tank",
+      "description": "You're the Goblin Cage - passive until provoked. You like to stay in your comfort zone (your cage), but if someone breaks your boundaries, you come out swinging with incredible strength.",
+      "traits": {
+        "aggression": 8,
+        "patience": 8,
+        "intelligence": 4,
+        "emotional_stability": 4,
+        "leadership": 2,
+        "loyalty": 7,
+        "risk_taking": 3,
+        "independence": 5,
+        "social_energy": 4,
+        "discipline": 5
+      },
+      "strengths": ["Strong rebound", "Defensive"],
+      "flaws": ["Two-faced", "Reactive"],
+      "relationship_style": "Chill until you push his buttons, then watch out."
+    },
+    {
+      "id": "executioner",
+      "name": "Executioner",
+      "rarity": "Epic",
+      "image": "/image/executioner.png",
+      "role": "Splash Control",
+      "description": "You're the Executioner - methodical and persistent. You believe in doing a job thoroughly, hitting problems on the way out and on the way back. You have a dark sense of duty.",
+      "traits": {
+        "aggression": 5,
+        "patience": 8,
+        "intelligence": 6,
+        "emotional_stability": 8,
+        "leadership": 4,
+        "loyalty": 9,
+        "risk_taking": 3,
+        "independence": 7,
+        "social_energy": 3,
+        "discipline": 9
+      },
+      "strengths": ["Thorough", "Reliable"],
+      "flaws": ["Cold", "Repetitive"],
+      "relationship_style": "Professional and emotionally detached."
+    },
+    {
+      "id": "witch",
+      "name": "Witch",
+      "rarity": "Epic",
+      "image": "/image/witch.png",
+      "role": "Spawner",
+      "description": "You're the Witch - a multitasking mother figure. You constantly create new things (skeletons) and surround yourself with a supportive entourage. You are never truly alone.",
+      "traits": {
+        "aggression": 4,
+        "patience": 7,
+        "intelligence": 7,
+        "emotional_stability": 6,
+        "leadership": 6,
+        "loyalty": 8,
+        "risk_taking": 4,
+        "independence": 3,
+        "social_energy": 8,
+        "discipline": 7
+      },
+      "strengths": ["Resourceful", "Never alone"],
+      "flaws": ["Distracted", "Needled"],
+      "relationship_style": "Caring but surrounds herself with distractions."
+    },
+    {
+      "id": "fisherman",
+      "name": "Fisherman",
+      "rarity": "Legendary",
+      "image": "/image/fisherman.png",
+      "role": "Disruptor",
+      "description": "You're the Fisherman - you pull people close to you, whether they like it or not. You are disruptive and love to change the flow of a situation. You have a sticky personality.",
+      "traits": {
+        "aggression": 5,
+        "patience": 6,
+        "intelligence": 6,
+        "emotional_stability": 7,
+        "leadership": 3,
+        "loyalty": 8,
+        "risk_taking": 6,
+        "independence": 6,
+        "social_energy": 7,
+        "discipline": 5
+      },
+      "strengths": ["Engaging", "Disruptive"],
+      "flaws": ["Clingy", "Interfering"],
+      "relationship_style": "Pulls you in and won't let go."
+    },
+    {
+      "id": "night_witch",
+      "name": "Night Witch",
+      "rarity": "Legendary",
+      "image": "/image/night_witch.png",
+      "role": "Spawner",
+      "description": "You're the Night Witch - dark, mysterious, and nocturnal. You prefer the shadows and bring your flying friends (bats) to the fight. You leave a lasting legacy even after you are gone.",
+      "traits": {
+        "aggression": 7,
+        "patience": 5,
+        "intelligence": 6,
+        "emotional_stability": 5,
+        "leadership": 5,
+        "loyalty": 7,
+        "risk_taking": 6,
+        "independence": 7,
+        "social_energy": 4,
+        "discipline": 6
+      },
+      "strengths": ["Mysterious", "Legacy"],
+      "flaws": ["Gloomy", "Fragile"],
+      "relationship_style": "Dark romance and deep connection."
+    },
+    {
+      "id": "mother_witch",
+      "name": "Mother Witch",
+      "rarity": "Legendary",
+      "image": "/image/mother_witch.png",
+      "role": "Support/Curse",
+      "description": "You're the Mother Witch - manipulative and transformative. You turn your enemies' strengths into your own gain (hogs). You control the flow of relationships by changing people.",
+      "traits": {
+        "aggression": 3,
+        "patience": 8,
+        "intelligence": 9,
+        "emotional_stability": 7,
+        "leadership": 6,
+        "loyalty": 5,
+        "risk_taking": 4,
+        "independence": 8,
+        "social_energy": 5,
+        "discipline": 8
+      },
+      "strengths": ["Clever", "Transformative"],
+      "flaws": ["Manipulative", "Controlling"],
+      "relationship_style": "tries to change her partner."
+    },
+    {
+      "id": "magic_archer",
+      "name": "Magic Archer",
+      "rarity": "Legendary",
+      "image": "/image/magic_archer.png",
+      "role": "Sniper",
+      "description": "You're the Magic Archer - you see angles others don't. You are intellectual, precise, and love geometry. You pierce through the surface to get to the heart of the matter.",
+      "traits": {
+        "aggression": 6,
+        "patience": 7,
+        "intelligence": 10,
+        "emotional_stability": 8,
+        "leadership": 5,
+        "loyalty": 6,
+        "risk_taking": 5,
+        "independence": 8,
+        "social_energy": 4,
+        "discipline": 9
+      },
+      "strengths": ["Visionary", "Precise"],
+      "flaws": ["Arrogant", "Calculated"],
+      "relationship_style": "Intellectual and deep, cuts through the noise."
+    },
+    {
+      "id": "ice_wizard",
+      "name": "Ice Wizard",
+      "rarity": "Legendary",
+      "image": "/image/ice_wizard.png",
+      "role": "Defense",
+      "description": "You're the Ice Wizard - cool, calm, and collected. You slow everyone else down and control the pace of the room. You are defensive and rarely lose your cool.",
+      "traits": {
+        "aggression": 2,
+        "patience": 10,
+        "intelligence": 8,
+        "emotional_stability": 9,
+        "leadership": 5,
+        "loyalty": 8,
+        "risk_taking": 2,
+        "independence": 7,
+        "social_energy": 3,
+        "discipline": 9
+      },
+      "strengths": ["Calm", "Controller"],
+      "flaws": ["Cold", "Slow"],
+      "relationship_style": "Cool and distant, but very stable."
+    },
+    {
+      "id": "sparky",
+      "name": "Sparky",
+      "rarity": "Legendary",
+      "image": "/image/sparky.png",
+      "role": "High DPS",
+      "description": "You're Sparky - you have a lot of charged-up potential. You take a long time to get ready, but when you release your energy, it is explosive and devastating. You are trash on wheels or a masterpiece, depending on the day.",
+      "traits": {
+        "aggression": 10,
+        "patience": 8,
+        "intelligence": 4,
+        "emotional_stability": 2,
+        "leadership": 2,
+        "loyalty": 6,
+        "risk_taking": 9,
+        "independence": 4,
+        "social_energy": 5,
+        "discipline": 3
+      },
+      "strengths": ["Powerful", "Terrifying"],
+      "flaws": ["Volatile", "Slow start"],
+      "relationship_style": "High maintenance but high reward."
+    },
+    {
+      "id": "lumberjack",
+      "name": "Lumberjack",
+      "rarity": "Legendary",
+      "image": "/image/lumberjack.png",
+      "role": "Fighter/Support",
+      "description": "You're the Lumberjack - fast, frantic, and fueled by Rage. You rush into things without thinking and leave a mess (or a buff) behind for your friends. You live life at 100mph.",
+      "traits": {
+        "aggression": 9,
+        "patience": 1,
+        "intelligence": 3,
+        "emotional_stability": 3,
+        "leadership": 4,
+        "loyalty": 8,
+        "risk_taking": 10,
+        "independence": 7,
+        "social_energy": 7,
+        "discipline": 2
+      },
+      "strengths": ["Generous", "Fast"],
+      "flaws": ["Reckless", "Erratic"],
+      "relationship_style": "Intense, fast, and leaves a mark."
+    },
+    {
+      "id": "bowler",
+      "name": "Bowler",
+      "rarity": "Epic",
+      "image": "/image/bowler.png",
+      "role": "Control",
+      "description": "You're the Bowler - simple and effective. You like to push people away and keep your distance while sipping a dark elixir. You enjoy the simple pleasures of rolling rocks.",
+      "traits": {
+        "aggression": 5,
+        "patience": 7,
+        "intelligence": 3,
+        "emotional_stability": 8,
+        "leadership": 2,
+        "loyalty": 7,
+        "risk_taking": 3,
+        "independence": 6,
+        "social_energy": 3,
+        "discipline": 6
+      },
+      "strengths": ["Consistent", "Chill"],
+      "flaws": ["Lazy", "Dismissive"],
+      "relationship_style": "Laid back and keeps things at arm's length."
+    },
+    {
+      "id": "electro_giant",
+      "name": "Electro Giant",
+      "rarity": "Epic",
+      "image": "/image/electro_giant.png",
+      "role": "Win Condition",
+      "description": "You're the Electro Giant - if people get too close, they get hurt. You walk around with a defensive zap pack that punishes anyone who tries to touch you. You are annoying to deal with and command attention.",
+      "traits": {
+        "aggression": 7,
+        "patience": 6,
+        "intelligence": 5,
+        "emotional_stability": 5,
+        "leadership": 6,
+        "loyalty": 6,
+        "risk_taking": 5,
+        "independence": 8,
+        "social_energy": 2,
+        "discipline": 7
+      },
+      "strengths": ["Defensive", "Reflective"],
+      "flaws": ["Prickly", "Annoying"],
+      "relationship_style": "Shocking personality, hard to get close to without getting burned."
+    },
+    {
+      "id": "elite_barbarians",
+      "name": "Elite Barbarians",
+      "rarity": "Common",
+      "image": "/image/elite_barbarians.png",
+      "role": "Win Condition",
+      "description": "You're the Elite Barbarians - aggressive, fast, and hated by many. You rush straight for the goal with zero regard for safety or strategy. You are pure adrenaline and toxicity.",
+      "traits": {
+        "aggression": 10,
+        "patience": 1,
+        "intelligence": 2,
+        "emotional_stability": 3,
+        "leadership": 2,
+        "loyalty": 8,
+        "risk_taking": 10,
+        "independence": 5,
+        "social_energy": 7,
+        "discipline": 1
+      },
+      "strengths": ["Fast", "Strong"],
+      "flaws": ["Toxic", "Impulsive"],
+      "relationship_style": "Rushes the relationship, intense and overwhelming."
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "rarity": "Rare",
+      "image": "/image/valkyrie.png",
+      "role": "Fighter",
+      "description": "You're the Valkyrie - confident, protective, and strong-willed. You excel at handling multiple challenges with grace and power. You're passionate and fiercely loyal, though your dominant nature can be intense.",
+      "traits": {
+        "aggression": 8,
+        "patience": 5,
+        "intelligence": 6,
+        "emotional_stability": 7,
+        "leadership": 8,
+        "loyalty": 8,
+        "risk_taking": 6,
+        "independence": 8,
+        "social_energy": 6,
+        "discipline": 7
+      },
+      "strengths": ["Confident", "Protective"],
+      "flaws": ["Dominant"],
+      "relationship_style": "Passionate and strong-willed."
+    },
+    {
+      "id": "mini_pekka",
+      "name": "Mini P.E.K.K.A",
+      "rarity": "Rare",
+      "image": "/image/mini_pekka.png",
+      "role": "Damage Dealer",
+      "description": "You're the Mini P.E.K.K.A - focused, loyal, and quietly devoted. You may be socially reserved, but when you commit to something, you're all in. Your loyalty runs deep, even if you don't always show it openly.",
+      "traits": {
+        "aggression": 7,
+        "patience": 4,
+        "intelligence": 5,
+        "emotional_stability": 6,
+        "leadership": 3,
+        "loyalty": 9,
+        "risk_taking": 6,
+        "independence": 5,
+        "social_energy": 4,
+        "discipline": 9
+      },
+      "strengths": ["Focused", "Loyal"],
+      "flaws": ["Socially awkward"],
+      "relationship_style": "Quiet but deeply devoted."
+    },
+    {
+      "id": "musketeer",
+      "name": "Musketeer",
+      "rarity": "Rare",
+      "image": "/image/musketeer.png",
+      "role": "Ranged DPS",
+      "description": "You're the Musketeer - strategic, reliable, and mature. You approach life with thoughtful precision and consistency. You're the person everyone can count on for sound advice and steady support.",
+      "traits": {
+        "aggression": 6,
+        "patience": 7,
+        "intelligence": 8,
+        "emotional_stability": 7,
+        "leadership": 6,
+        "loyalty": 7,
+        "risk_taking": 4,
+        "independence": 7,
+        "social_energy": 5,
+        "discipline": 9
+      },
+      "strengths": ["Strategic", "Reliable"],
+      "flaws": ["Emotionally reserved"],
+      "relationship_style": "Mature and thoughtful."
+    },
+    {
+      "id": "wizard",
+      "name": "Wizard",
+      "rarity": "Rare",
+      "image": "/image/wizard.png",
+      "role": "Splash DPS",
+      "description": "You're the Wizard - brilliant, powerful, and mentally stimulating. Your intelligence is your greatest weapon. You're intense and fascinating, though your ego can sometimes get in the way.",
+      "traits": {
+        "aggression": 8,
+        "patience": 4,
+        "intelligence": 9,
+        "emotional_stability": 5,
+        "leadership": 6,
+        "loyalty": 6,
+        "risk_taking": 7,
+        "independence": 8,
+        "social_energy": 6,
+        "discipline": 5
+      },
+      "strengths": ["Brilliant", "Powerful"],
+      "flaws": ["Ego-driven"],
+      "relationship_style": "Intense and mentally stimulating."
+    },
+    {
+      "id": "pekka",
+      "name": "P.E.K.K.A",
+      "rarity": "Epic",
+      "image": "/image/pekka.png",
+      "role": "Tank Killer",
+      "description": "You're the P.E.K.K.A - extremely loyal, deep, and emotionally complex. You're incredibly disciplined and committed, with loyalty that knows no bounds. You may be slow to express emotions, but they run incredibly deep.",
+      "traits": {
+        "aggression": 8,
+        "patience": 7,
+        "intelligence": 6,
+        "emotional_stability": 8,
+        "leadership": 7,
+        "loyalty": 10,
+        "risk_taking": 4,
+        "independence": 6,
+        "social_energy": 2,
+        "discipline": 10
+      },
+      "strengths": ["Extremely loyal", "Deep"],
+      "flaws": ["Emotionally closed"],
+      "relationship_style": "Deep loyalty, slow expression."
+    },
+    {
+      "id": "golem",
+      "name": "Golem",
+      "rarity": "Epic",
+      "image": "/image/golem.png",
+      "role": "Tank",
+      "description": "You're the Golem - unshakeable, protective, and rock-solid. You're patient beyond measure and provide steadfast support. You're the foundation everyone builds upon, even if you're emotionally reserved.",
+      "traits": {
+        "aggression": 5,
+        "patience": 10,
+        "intelligence": 3,
+        "emotional_stability": 9,
+        "leadership": 8,
+        "loyalty": 9,
+        "risk_taking": 2,
+        "independence": 3,
+        "social_energy": 4,
+        "discipline": 9
+      },
+      "strengths": ["Unshakeable", "Protective"],
+      "flaws": ["Emotionally distant"],
+      "relationship_style": "Rock-solid but quiet."
+    },
+    {
+      "id": "princess",
+      "name": "Princess",
+      "rarity": "Legendary",
+      "image": "/image/princess.png",
+      "role": "Long Range",
+      "description": "You're the Princess - visionary, creative, and selective. You're independent and choose your connections carefully. You have a unique perspective and aren't afraid to stand apart from the crowd.",
+      "traits": {
+        "aggression": 5,
+        "patience": 7,
+        "intelligence": 8,
+        "emotional_stability": 6,
+        "leadership": 7,
+        "loyalty": 6,
+        "risk_taking": 4,
+        "independence": 8,
+        "social_energy": 6,
+        "discipline": 7
+      },
+      "strengths": ["Visionary", "Creative"],
+      "flaws": ["Emotionally guarded"],
+      "relationship_style": "Independent and selective."
+    },
+    {
+      "id": "electro_wizard",
+      "name": "Electro Wizard",
+      "rarity": "Legendary",
+      "image": "/image/electro_wizard.png",
+      "role": "Disruptor",
+      "description": "You're the Electro Wizard - a quick thinker who's dynamic and electrifying! You're intelligent and adaptable, bringing energy to every situation. Your restless nature keeps things interesting but can be inconsistent.",
+      "traits": {
+        "aggression": 7,
+        "patience": 4,
+        "intelligence": 8,
+        "emotional_stability": 5,
+        "leadership": 6,
+        "loyalty": 6,
+        "risk_taking": 7,
+        "independence": 7,
+        "social_energy": 7,
+        "discipline": 5
+      },
+      "strengths": ["Quick thinker"],
+      "flaws": ["Restless"],
+      "relationship_style": "Dynamic but inconsistent."
+    },
+    {
+      "id": "monk",
+      "name": "Monk",
+      "rarity": "Champion",
+      "image": "/image/monk.png",
+      "role": "Tank Controller",
+      "description": "You're the Monk - wise, centered, and spiritually grounded. You possess deep emotional stability and inner peace. You're a natural leader with profound insight, though your emotional distance can be challenging for others.",
+      "traits": {
+        "aggression": 3,
+        "patience": 10,
+        "intelligence": 9,
+        "emotional_stability": 10,
+        "leadership": 9,
+        "loyalty": 9,
+        "risk_taking": 2,
+        "independence": 8,
+        "social_energy": 2,
+        "discipline": 10
+      },
+      "strengths": ["Wise", "Centered"],
+      "flaws": ["Emotionally distant"],
+      "relationship_style": "Deep, spiritual stability."
+    },
+    {
+      "id": "archer_queen",
+      "name": "Archer Queen",
+      "rarity": "Champion",
+      "image": "/image/archer_queen.png",
+      "role": "Precision DPS",
+      "description": "You're the Archer Queen - strategic, independent, and precise. You are a strong and loyal partner, but can be emotionally reserved. You approach things with intelligence and discipline.",
+      "traits": {
+            "aggression": 7,
+            "patience": 8,
+            "intelligence": 9,
+            "emotional_stability": 7,
+            "leadership": 9,
+            "loyalty": 8,
+            "risk_taking": 5,
+            "independence": 9,
+            "social_energy": 5,
+            "discipline": 9
+      },
+      "strengths": ["Strategic", "Independent"],
+      "flaws": ["Emotionally reserved"],
+      "relationship_style": "Strong and loyal."
+    }
+  ]
+}
